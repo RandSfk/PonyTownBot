@@ -2,15 +2,17 @@
   "version": "4.0",
   "required": true,
   "changelog": [
-    "Dukungan login menggunakan akun Google",
-    "Pembaruan tampilan Dashboard agar lebih modern dan nyaman digunakan",
-    "Pembaruan RandEngine Editor dengan pengalaman menulis kode yang lebih modern",
-    "Penambahan Music Player untuk memutar musik di Pony Town Bot",
-    "Pembaruan sistem notifikasi agar tidak mengganggu gameplay",
-    "Peningkatan fitur Export/Import OC yang saat ini masih dalam tahap Beta dan tersedia secara terbatas",
-    "Penyediaan Standalone APK yang terpisah dari Pony Town original",
-    "APK kini dapat diunduh langsung melalui website",
-    "Pembaruan tampilan dokumentasi agar lebih nyaman dibaca dan dinavigasi",
-    "Peningkatan stabilitas, performa, dan pengalaman penggunaan secara keseluruhan"
+    "Memperkenalkan RandPathfinder dengan navigasi otomatis dan pencarian rute dinamis.",
+    "Menambahkan fitur Follow Player dan Go To Location untuk menuju tempat yang ditandai.",
+    "Menambahkan pengaturan Pathfinder baru, termasuk kontrol tampilan indikator target.",
+    "Menambahkan Auto Collect Gift untuk memantau gift dan mengarahkan Pathfinder ke lokasi spawn.",
+    "Mengaktifkan kembali AI chat dengan pengelolaan riwayat dan penanganan pesan.",
+    "Menambahkan shortcut whisper, add friend, dan party dari chatlog.",
+    "Menambahkan pengaturan Automation, termasuk jeda setelah chat dan penerimaan notifikasi otomatis.",
+    "Memperbarui Anti-AFK agar dapat masuk kembali ke game saat karakter tidak sedang bermain.",
+    "Menambahkan dukungan Picture-in-Picture (PiP).",
+    "Menambahkan pilihan bahasa UI Indonesia dan English.",
+    "Mencegah keyboard Android muncul saat bot mengetik pesan.",
+    "Memperbaiki beberapa bug dan menonaktifkan sementara Music Player."
   ]
 }
