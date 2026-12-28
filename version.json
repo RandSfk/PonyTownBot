@@ -4,7 +4,7 @@
   "changelog": [
     "Memperkenalkan RandPathfinder dengan navigasi otomatis dan pencarian rute dinamis.",
     "Menambahkan fitur Follow Player dan Go To Location untuk menuju tempat yang ditandai.",
-    "Menambahkan pengaturan Pathfinder baru, termasuk kontrol tampilan indikator target.",
+    "Memperbarui UI dan menambahkan pengaturan Pathfinder, termasuk kontrol tampilan indikator target.",
     "Menambahkan Auto Collect Gift untuk memantau gift dan mengarahkan Pathfinder ke lokasi spawn.",
     "Mengaktifkan kembali AI chat dengan pengelolaan riwayat dan penanganan pesan.",
     "Menambahkan shortcut whisper, add friend, dan party dari chatlog.",
